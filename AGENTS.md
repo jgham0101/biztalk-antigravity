@@ -46,7 +46,7 @@
 
 ## 3. 프로젝트 구조
 
-### 현재 상태 (STEP 2. 백엔드 구현 완료)
+### 현재 상태 (STEP 3. 프론트엔드 구현 완료)
 ```text
 biztalk_antigravity/
 ├── .agents/
@@ -67,11 +67,15 @@ biztalk_antigravity/
 │   │   └── tone_converter.py # LangChain ChatUpstage(solar-pro4) 연동
 │   └── requirements.txt    # 최신 버전 명시 (fastapi, uvicorn, langchain, langchain-upstage, python-dotenv, pydantic)
 ├── frontend/
+│   ├── index.html          # 메인 UI (수신 대상 4종, 입력/결과창, 로딩/복사)
 │   ├── css/
+│   │   └── style.css       # 반응형 레이아웃 및 상태 스타일
 │   └── js/
+│       └── app.js          # 대상 토글, /api/convert 호출, 클립보드 복사
 ├── plans/
 │   ├── step1_env_setup.md
-│   └── step2_backend.md
+│   ├── step2_backend.md
+│   └── step3_frontend.md
 ├── .env                    # API 키 (조회·출력·커밋 절대 금지)
 ├── .gitignore              # .env, .venv/, __pycache__/, *.pyc, .DS_Store, node_modules/
 ├── 개요서_업무말투변환기.md
