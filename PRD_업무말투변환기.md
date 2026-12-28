@@ -86,7 +86,7 @@ AI도 사람도 "끝"의 기준이 명확해야 헤매지 않습니다. 기준 �
 - [ ] FastAPI 서버가 로컬에서 정상 실행된다 (`uvicorn main:app`)
 - [ ] Health Check 기능이 존재해야 한다
 - [ ] `POST /api/convert` 엔드포인트가 존재한다
-- [ ] Upstage Solar-Pro4 API 호출이 정상 작동한다
+- [ ] Upstage solar-pro4 API 호출이 정상 작동한다
 - [ ] 수신 대상(4종)에 따라 다른 프롬프트가 적용된다
 - [ ] CORS 설정이 되어 있어 프론트엔드에서 호출 가능하다
 - [ ] `.env` 파일로 API 키를 관리하고, `.gitignore`에 등록되어 있다
@@ -155,7 +155,7 @@ UPSTAGE_API_KEY=your_api_key_here
 |----|------|------|
 | F-01 | 텍스트 입력 | 사용자가 변환할 원문을 자유롭게 입력 |
 | F-02 | 수신 대상 선택 | 상사 / 타팀 동료 / 고객 / 팀 내 동료 중 선택 |
-| F-03 | 말투 변환 처리 | FastAPI → LangChain → Solar-Pro4 호출 |
+| F-03 | 말투 변환 처리 | FastAPI → LangChain → solar-pro4 호출 |
 | F-04 | 결과 출력 | 변환된 텍스트를 화면에 표시 |
 | F-05 | 로딩 표시 | API 호출 중 처리 중 상태 표시 |
 | F-06 | 결과 복사 | 변환 결과를 클립보드에 복사 |
@@ -303,7 +303,7 @@ FastAPI는 Swagger UI를 기본 제공하므로 서버가 기동 중인 상태�
 
 ### [ ] STEP 2. 백엔드 구현 
 
-> 원칙 2 적용: 구현 전 Solar-Pro4 연동 방식을 먼저 확인하세요.
+> 원칙 2 적용: 구현 전 solar-pro4 연동 방식을 먼저 확인하세요.
 * Upstage 공식 문서를 반드시 먼저 확인하세요 [Upstage Console](https://console.upstage.ai/)
 
 **구현 순서**
